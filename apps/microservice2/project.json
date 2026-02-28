@@ -1,0 +1,30 @@
+{
+  "name": "microservice2",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "tags": ["scope:microservice2", "type:go"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "outputs": ["{projectRoot}/microservice2"],
+      "options": {
+        "command": "go build -o microservice2 .",
+        "cwd": "apps/microservice2"
+      }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "go run .",
+        "cwd": "apps/microservice2"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "go test ./...",
+        "cwd": "apps/microservice2"
+      }
+    }
+  }
+}

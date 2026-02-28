@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Nx
+tmp/
+.nx/
+dist/
+
+# Build outputs
+*.jar
+*.war
+*.class
+target/
+apps/microservice2/microservice2
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Go
+*.exe
+*.test
+vendor/
+
+# Misc
+*.swp
+*.swo
+*~

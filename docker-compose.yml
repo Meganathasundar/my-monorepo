@@ -1,0 +1,27 @@
+services:
+  ui:
+    build:
+      context: .
+      dockerfile: apps/ui/Dockerfile
+    ports:
+      - "3000:3000"
+    depends_on:
+      - microservice1
+      - microservice2
+    environment:
+      - VITE_MS1_URL=http://microservice1:8081
+      - VITE_MS2_URL=http://microservice2:8082
+
+  microservice1:
+    build:
+      context: .
+      dockerfile: apps/microservice1/Dockerfile
+    ports:
+      - "8081:8081"
+
+  microservice2:
+    build:
+      context: .
+      dockerfile: apps/microservice2/Dockerfile
+    ports:
+      - "8082:8082"
